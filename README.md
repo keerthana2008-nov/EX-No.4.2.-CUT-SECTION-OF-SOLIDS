@@ -11,38 +11,33 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+ 1. Open the Autodesk fusion 360 and make a new file. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Now draw a line at 1.501 from the axis and make a 4.22 diameter circle touching the line and then draw a 4.522 diameter circle
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+<img width="475" height="851" alt="Screenshot 2026-11-13 182359" src="https://github.com/user-attachments/assets/2c377a3e-547c-4a7e-b7ad-acdfcc53b60a" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
+3. Now draw a line that horizontally cuts the circle which is 3.520mm from the x axis.
  
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+ 4. Then a draw a lower part of glass with a line which is 0.123 mm and the bottom part is 1.366mm.
+ 
+ 5. And when you complete the required process, click the create sketch and then revolve it
 
-## INPUT:
+<img width="265" height="836" alt="Screenshot 2026-11-13 182939" src="https://github.com/user-attachments/assets/66c22db8-ac14-44e1-8974-2290dc0b2b75" />
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+6. Now the diagram gets completed and then press the finish sketch  before revolving and select from drawing from the drawing
 
-## OUTPUT:
+<img width="270" height="276" alt="Screenshot 2026-11-13 182833" src="https://github.com/user-attachments/assets/33bf5348-ad75-45c6-9855-c8161b77839f" />
 
+7. Now change it to the top view and then click the selection view and make the other views. And then save all the changes that you made and export the file
+
+<img width="861" height="691" alt="Screenshot 2026-11-17 161737" src="https://github.com/user-attachments/assets/94f2aa70-589a-4601-b709-1db524882e21" />
+
+## OUTPUT
+
+
+<img width="1023" height="732" alt="Screenshot 2026-11-17 161529" src="https://github.com/user-attachments/assets/b28be9f8-a111-4031-b58d-2b3535c86972" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
